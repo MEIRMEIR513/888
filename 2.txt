@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# העתקת קובצי ה-MP4 מ-/workspaces/S אל ~/Videos והפעלת remote-video
+# העתקת קובצי ה-MP4 מ-/workspaces/S אל ~/Videos, הפעלת remote-video
+# ופרסום שלו ל-Dev Tunnel כמו בענף http-devtunnel של remote-browser.
 # להריץ בטרמינל של אותו GitHub Codespace.
 
 # 1) העתקת הסרטונים לתיקייה שממנה remote-video מחפש קבצים
@@ -28,13 +29,14 @@ else
   cd "$WORKDIR"
 fi
 
-# 3) עצירת שרת remote-video קודם על פורט 8080, אם רץ
+# 3) עצירת שרת וטאנל קודמים של remote-video על פורט 8080, אם רצים
+pkill -f '[d]evtunnel host -p 8080' 2>/dev/null || true
 fuser -k 8080/tcp 2>/dev/null || true
 sleep 1
 
-# 4) הפעלת השרת. הוא ידפיס כתובת עם טוקן, למשל:
-#    http://127.0.0.1:8080/?token=XXXX
-#    ב-Codespace: פתח את לשונית Ports, לחץ על פורט 8080,
-#    והוסף בסוף הכתובת את ?token=XXXX שהשרת הדפיס.
-echo "Starting remote-video on port 8080, serving $HOME/Videos"
-VIDEO_DIR="$HOME/Videos" PORT=8080 node server.js
+# 4) הפעלת השרת ופרסום ל-Dev Tunnel (כמו install-http.sh בענף HTTP).
+#    השרת ידפיס כתובת מקומית עם טוקן:  http://127.0.0.1:8080/?token=XXXX
+#    והטאנל ידפיס כתובת ציבורית:       https://....devtunnels.ms
+#    פתח בדפדפן את כתובת הטאנל והוסף לה בסוף את ?token=XXXX
+echo "Starting remote-video and publishing port 8080 via Dev Tunnel..."
+VIDEO_DIR="$HOME/Videos" PORT=8080 bash install-http.sh
