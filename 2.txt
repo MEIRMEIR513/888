@@ -1,5 +1,37 @@
-sudo apt-get install -y \
-  libatk1.0-0t64 libatk-bridge2.0-0t64 libcups2t64 \
-  libxkbcommon0 libasound2t64 libgbm1 \
-  libxcomposite1 libxdamage1 libxfixes3 \
-  libxrandr2 libatspi2.0-0t64
+#!/usr/bin/env bash
+set -euo pipefail
+
+# 1) Stop the previous Remote Browser server and its Dev Tunnel.
+pkill -f '[n]ode server.js' 2>/dev/null || true
+pkill -f '[d]evtunnel host -p 8079' 2>/dev/null || true
+sleep 2
+
+# 2) Clear this terminal display.
+printf '\033c'
+
+# 3) Get the updated HTTP-only branch in its own workspace directory.
+WORKDIR="/workspaces/remote-browser"
+mkdir -p /workspaces
+
+if [ -d "$WORKDIR/.git" ]; then
+  cd "$WORKDIR"
+  REMOTE="$(git remote get-url origin)"
+  case "$REMOTE" in
+    https://github.com/MEIRMEIR513/remote-browser|https://github.com/MEIRMEIR513/remote-browser.git|git@github.com:MEIRMEIR513/remote-browser.git)
+      ;;
+    *)
+      echo "ERROR: $WORKDIR is a different Git repository ($REMOTE). Stopping to avoid changing it."
+      exit 1
+      ;;
+  esac
+  git fetch origin
+  git switch http-devtunnel 2>/dev/null || git switch --track -c http-devtunnel origin/http-devtunnel
+  git pull --ff-only origin http-devtunnel
+else
+  git clone --branch http-devtunnel https://github.com/MEIRMEIR513/remote-browser.git "$WORKDIR"
+  cd "$WORKDIR"
+fi
+
+# 4) Install/update dependencies, start Chrome + HTTP server, and publish the Dev Tunnel.
+# The script may ask you to sign in to Microsoft Dev Tunnels.
+bash install-http.sh
