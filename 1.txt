@@ -1,32 +1,28 @@
 POSSIBLE FACTOR
 Browser Settings or Extensions Detected
-A browser setting, privacy feature, or extension appears to modify standard browser APIs. This alone
+A
+browser setting, privacy feature, or extension appears to modify standard browser APIs. This alone
 does not mean Turnstile will block you, though it can occasionally affect verification.
 Common settings and extensions that do this:
 •
 Built-in protections such as Firefox Resist Fingerprinting
-•
 Canvas Defender / CanvasBlocker
 •
-•
-•
 Privacy Badger (in strict mode)
+•
 uBlock Origin (with strict settings)
 NoScript
 Trace
-•
 Chameleon / Random User-Agent
 Why is this noted?
 Turnstile evaluates a combination of browser and network signals to protect sites from automated
-traffic, not to identify you. Settings or extensions that alter or mask those APls can sometimes make
+traffic, not to identify you. Settings or extensions that alter or mask those APIs can sometimes make
 your browser look similar to automated bots, which may cause the automated check to fail or trigger
-extra checks. If you are having trouble on a site, temporarily pausing them for that site may help.Technical details
-Copy results
-Share with support if asked.
-Session ID: 7E7C1E3B150343778C31D2392B39A212
-IP address: 20.61.126. 215
-Timestamp: 2026-12-24T15:54:16.977Z
-Browser: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/15
+extra checks. If you are having trouble on a site, temporarily pausing them for that site may help.
+RetestSession ID: 604D0088E7D0433AAED52557100A5B33
+IP address: 20.61.126.215
+Timestamp: 2026-12-24T16:01:12.157Z
+Browser: Mozilla/5.0 (X11; Linux x86 64) ApplewebKit/537.36 (KHTML, like Gecko) HeadlessChrome/15
 8.0.0.0 Safari/537.36
 Turnstile Status: failed
 Diagnostic results
@@ -37,3 +33,4 @@ Clock synchronized
 Browser Settings
 Generic or Software Graphics Renderer
 Server Connection
+Can reach Cloudflare
