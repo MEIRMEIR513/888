@@ -1,4 +1,4 @@
-# הפעלה מחדש של Remote Browser אחרי עדכון תיקון Chrome
+# הפעלה מחדש של Remote Browser עם תיקון WebGL/SwiftShader
 # להריץ בטרמינל של אותו GitHub Codespace.
 
 set -e
@@ -20,7 +20,7 @@ fi
 
 rm -f "$CHROME_PROFILE/SingletonLock" "$CHROME_PROFILE/SingletonSocket" "$CHROME_PROFILE/SingletonCookie"
 
-# איתור תיקיית הפרויקט: קודם נתיב ה-Codespace שנמצא, ואז נתיב הבית
+# איתור תיקיית הפרויקט
 if [ -d "/workspaces/remote-browser/.git" ]; then
   PROJECT_DIR="/workspaces/remote-browser"
 elif [ -d "$HOME/remote-browser/.git" ]; then
@@ -38,6 +38,10 @@ echo "Project directory: $PROJECT_DIR"
 git fetch origin
 git checkout http-devtunnel
 git pull --ff-only origin http-devtunnel
+
+# הפעלת SwiftShader רק עבור Chrome של Remote Browser.
+# נדרש בסביבת Codespaces שבה Chrome עבר אוטומטית ל-Software WebGL.
+export RB_ENABLE_SWIFTSHADER=1
 
 # התקנת/בדיקת התלויות, הפעלת PulseAudio ו-FFmpeg,
 # הפעלת השרת ופתיחת Dev Tunnel
