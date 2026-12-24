@@ -1,0 +1,33 @@
+# הפעלה מחדש של Remote Browser אחרי עדכון תיקון Chrome
+# להריץ בטרמינל של אותו GitHub Codespace.
+
+set -e
+
+cd "$HOME"
+
+# עצירת שרת Remote Browser ו-Dev Tunnel ישנים
+pkill -f '[n]ode server.js' 2>/dev/null || true
+pkill -f '[d]evtunnel host -p 8079' 2>/dev/null || true
+
+# עצירת Chrome רק אם הוא משתמש בפרופיל של Remote Browser
+CHROME_PROFILE="$HOME/rb-profile"
+pkill -f "[c]hrome.*--user-data-dir=$CHROME_PROFILE" 2>/dev/null || true
+sleep 3
+
+# לא מוחקים קובצי נעילה אם Chrome עדיין משתמש בפרופיל
+if pgrep -f "[c]hrome.*--user-data-dir=$CHROME_PROFILE" >/dev/null 2>&1; then
+  echo "ERROR: Chrome עדיין משתמש בפרופיל $CHROME_PROFILE. לא מוחקים קובצי נעילה."
+  exit 1
+fi
+
+rm -f "$CHROME_PROFILE/SingletonLock" "$CHROME_PROFILE/SingletonSocket" "$CHROME_PROFILE/SingletonCookie"
+
+# עדכון הקוד לענף שבו נשמר תיקון Chrome
+cd "$HOME/remote-browser"
+git fetch origin
+git checkout http-devtunnel
+git pull --ff-only origin http-devtunnel
+
+# התקנת/בדיקת התלויות, הפעלת PulseAudio ו-FFmpeg,
+# הפעלת השרת ופתיחת Dev Tunnel
+bash install-http.sh
