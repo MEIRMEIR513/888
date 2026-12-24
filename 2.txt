@@ -1,17 +1,17 @@
 #!/usr/bin/env bash
-set -euo pipefail
+# אבחון: למה הנגן לא רואה את הסרט שב-~/Videos, ואז הפעלה מחדש.
+# להריץ בטרמינל של Azure Cloud Shell, ולהדביק את הפלט ל-888/1.txt.
 
-# נגן וידאו ל-Azure Cloud Shell: התקנה בלי sudo והפעלה בפקודה אחת.
-# להריץ בטרמינל של Azure Cloud Shell (Bash).
-#
-# אחרי ההרצה: Web Preview (האייקון למעלה) -> Configure -> פורט 8099
-# -> Open and browse. הסרטים נלקחים מ-~/Videos ומ-~/clouddrive/Videos.
-
-cd "$HOME"
-if [ -d "$HOME/cloudshell-video/.git" ]; then
-  git -C "$HOME/cloudshell-video" pull --ff-only origin main
-else
-  git clone https://github.com/MEIRMEIR513/cloudshell-video.git "$HOME/cloudshell-video"
-fi
-
+echo "HOME=$HOME"
+echo "--- ls ~/Videos ---"
+ls -la "$HOME/Videos"
+echo "--- health ---"
+curl -s http://127.0.0.1:8099/api/health; echo
+echo "--- api/files ---"
+curl -s http://127.0.0.1:8099/api/files; echo
+echo "--- server.log (last 20) ---"
+tail -20 "$HOME/cloudshell-video/server.log" 2>/dev/null || echo "no log"
+echo "--- restarting server ---"
 bash "$HOME/cloudshell-video/restart.sh"
+echo "--- api/files after restart ---"
+curl -s http://127.0.0.1:8099/api/files; echo
