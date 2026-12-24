@@ -1,34 +1,36 @@
-Requesting a Cloud Shell.Succeeded. 
-Connecting terminal...
+@a05456 ➜ /workspaces/S/remote-browser (http-devtunnel) $ ls
+index.html  install-http.sh  package.json  server.js  setup-libs.sh  start.sh  tunnel.sh
+@a05456 ➜ /workspaces/S/remote-browser (http-devtunnel) $ ./setup-libs.sh
+Done. Now run ./start.sh
+@a05456 ➜ /workspaces/S/remote-browser (http-devtunnel) $ bash install-http.sh
+[1/4] Installing Microsoft Dev Tunnels CLI...
+[2/4] GitHub sign-in (device-code flow)...
+Run the displayed URL/code if the CLI asks you to complete sign-in.
+Browse to https://github.com/login/device and enter the code: 15E6-B964
+Logged in as MEIRMEIR513 using GitHub.
+[3/4] Installing Node dependencies and Chrome...
 
-Your Cloud Shell session will be ephemeral so no files or system changes will persist beyond your current session.
-wrytzmh [ ~ ]$ echo "" | gh auth login --with-token
-gh codespace ssh --repo a05456/S
-Welcome to Ubuntu 24.04.5 LTS (GNU/Linux 6.8.0-1073-azure x86_64)
 
- * Documentation:  https://help.ubuntu.com
- * Management:     https://landscape.canonical.com
- * Support:        https://ubuntu.com/pro
-Last login: Tue Dec 22 21:13:42 2026 from ::1
-@a05456 ➜ /workspaces/S (main) $ git clone https://github.com/MEIRMEIR513/remote-browser.git
-Cloning into 'remote-browser'...
-remote: Enumerating objects: 264, done.
-remote: Counting objects: 100% (264/264), done.
-remote: Compressing objects: 100% (256/256), done.
-remote: Total 264 (delta 154), reused 11 (delta 3), pack-reused 0 (from 0)
-Receiving objects: 100% (264/264), 62.72 KiB | 2.99 MiB/s, done.
-Resolving deltas: 100% (154/154), done.
-@a05456 ➜ /workspaces/S (main) $ git fetch origin
-@a05456 ➜ /workspaces/S (main) $ git checkout http-devtunnel
-error: pathspec 'http-devtunnel' did not match any file(s) known to git
-@a05456 ➜ /workspaces/S (main) $ Resolving deltas: 100% (154/154), done. @a05456 ➜ /workspaces/S (main) $ git fetch origin @a05456 ➜ /workspaces/S (main) $ git checkout http-devtunnel error: pathspec 'http-devtunnel' did not match any file(s) known to git @a05456 ➜ /workspaces/S (main) $ 
--bash: syntax error near unexpected token `('
-@a05456 ➜ /workspaces/S (main) $ git fetch origin http-devtunnel:http-devtunnel
-git checkout http-devtunnel
-fatal: couldn't find remote ref http-devtunnel
-error: pathspec 'http-devtunnel' did not match any file(s) known to git
-@a05456 ➜ /workspaces/S (main) $ 
-
+added 1 package in 2s
+npm notice
+npm notice New major version of npm available! 11.19.1 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice
+Chrome is missing system libraries. Run ./setup-libs.sh, then rerun this script:
+        libatk-1.0.so.0 => not found
+        libatk-bridge-2.0.so.0 => not found
+        libcups.so.2 => not found
+        libxkbcommon.so.0 => not found
+        libasound.so.2 => not found
+        libgbm.so.1 => not found
+        libXcomposite.so.1 => not found
+        libXdamage.so.1 => not found
+        libXfixes.so.3 => not found
+        libXrandr.so.2 => not found
+        libatspi.so.0 => not found
+@a05456 ➜ /workspaces/S/remote-browser (http-devtunnel) $ 
+@a05456 ➜ /workspaces/S/remote-browser (http-devtunnel) $ 
 
 
 
