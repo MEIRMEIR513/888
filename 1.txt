@@ -1,23 +1,14 @@
-ces/S (main) $ pwd
-/workspaces/S
-@a05456 ➜ /workspaces/S (main) $ ls -la 
-total 40
-drwxrwxrwx+ 8 codespace root      4096 Dec 24 14:53 .
-drwxr-xrwx+ 6 codespace root      4096 Dec 24 15:21 ..
-drwxrwxrwx+ 8 codespace root      4096 Dec 24 15:00 .git
-drwxrwxrwx+ 4 codespace codespace 4096 Dec  8 16:14 1
-drwxrwxrwx+ 3 codespace codespace 4096 Dec 22 21:15 74
--rw-rw-rw-  1 codespace root         1 Nov 11 08:21 DA
-drwxrwxrwx+ 8 codespace codespace 4096 Nov 15 07:52 browser-agent-playwright-nokk
-drwxrwxrwx+ 6 codespace codespace 4096 Nov 15 10:14 gemini-cli
--rw-rw-rw-  1 codespace codespace   80 Nov 15 07:51 package-lock.json
-drwxrwxrwx+ 4 codespace codespace 4096 Dec 24 15:06 remote-browser
-@a05456 ➜ /workspaces/S (main) $ ls -la /workspaces
-total 24
-drwxr-xrwx+ 6 codespace root      4096 Dec 24 15:21 .
-drwxr-xr-x  1 root      root      4096 Nov 11 08:19 ..
-drwxr-xr-x+ 4 codespace root      4096 Nov 11 08:19 .codespaces
-drwxrwxrwx+ 2 codespace codespace 4096 Nov 11 08:21 .oryx
-drwxrwxrwx+ 8 codespace root      4096 Dec 24 14:53 S
-drwxrwxrwx+ 4 codespace codespace 4096 Dec 24 15:27 remote-browser
-@a05456 ➜ /workspaces/S (main) $ 
+IP address: 20.61.126. 215
+Timestamp: 2026-12-24T15:47:48.223Z
+Browser: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/15
+8.0.0.0 Safari/537.36
+Turnstile Status: failed
+Diagnostic results
+Automation Check
+No automation detected
+System Clock
+Clock synchronized
+Browser Settings
+Generic or Software Graphics Renderer
+Server Connection
+Can reach Cloudflare
