@@ -1,11 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
-# עדכון, המרה מהירה של מה שנשאר, והפעלת הנגן. להריץ ב-Azure Cloud Shell.
+# עדכון והפעלת הנגן. להריץ ב-Azure Cloud Shell.
+# אחרי ההרצה: Web Preview פורט 8099, רענון Ctrl+F5.
+# בדוק את שורת "תמיכת הדפדפן הזה" ולחץ "נגן ישיר (HEVC)" ליד הפרק.
 git -C "$HOME/cloudshell-video" pull --ff-only
-
-# המרה במצב מהיר (ultrafast, עד 480p) — מתאים לפרקים ארוכים.
-# מה שכבר הומר ידולג אוטומטית.
-bash "$HOME/cloudshell-video/convert-all.sh" --fast
-
-# הפעלת הנגן, ואז Web Preview פורט 8099 (רענון Ctrl+F5)
 bash "$HOME/cloudshell-video/restart.sh"
