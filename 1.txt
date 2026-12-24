@@ -1,22 +1,7 @@
-Hosting port: 8079
-Connect via browser: https://l844nb7s-8079.euw.devtunnels.ms
-Inspect network activity: https://l844nb7s-8079-inspect.euw.devtunnels.ms
+n: 🇮🇱🇮🇱🇮🇱 [7700742449076948225].mp4
+[download] 100% of    1.53MiB in 00:00:00 at 1.62MiB/s
+@a05456 ➜ /workspaces/S (main) $ ls
+ 1   74   DA   browser-agent-playwright-nokk   gemini-cli   package-lock.json   remote-browser   remote-browser-v2  '🇮🇱🇮🇱🇮🇱 [7700742449076948225].mp4'
+@a05456 ➜ /workspaces/S (main) $ 
 
-Ready to accept connections for tunnel: amusing-ocean-kzsrtvt.euw
-[http] page /
-[cloudflare:response] 200  https://debug.challenges.cloudflare.com/
-[cloudflare:response] 200  https://challenges.cloudflare.com/turnstile/v0/g/17ee31ac63b7/api.js
-[cloudflare:response] 200  https://challenges.cloudflare.com/turnstile/v0/g/17ee31ac63b7/api.js
-[cloudflare:response] 200  https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/jvn9h/0x4AAAAAABFlBOxeiHIxst8q/dark/fbE/new/normal?lang=auto
-[page:console] warning [Cloudflare Turnstile] Ignored message from unexpected source for event: turnstileDebugRay.
-[cloudflare:response] 200  https://debug.challenges.cloudflare.com/api/check
-[cloudflare:response] 400  https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/orchestrate/jsch/v1
-[browser:log] error Failed to load resource: the server responded with a status of 400 () https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/orchestrate/jsch/v1
-[24735:24735:1224/160602.996245:ERROR:gpu/command_buffer/service/gl_utils.cc:431] [.WebGL-0xc1404f5aa00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
-[24735:24735:1224/160603.055936:ERROR:gpu/command_buffer/service/gl_utils.cc:431] [.WebGL-0xc1404f5aa00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
-[cloudflare:response] 200  https://debug.challenges.cloudflare.com/api/log
-[page:console] warning [Cloudflare Turnstile] Error: 600010.
-[cloudflare:response] 200  https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rchClZXTUTQfuSEKMMzXtj0oEyH1P68d5gjhLmEGT_v0J4xAAjWmN1cB-_FHrH_o9-Xka5APggWcnDzWm9kFPzYqH6kNcVJyI0/jvn9h/0x4AAAAAABFlBOxeiHIxst8q/dark/fbE/failure_retry/normal?lang=auto
-[page:console] warning [Cloudflare Turnstile] Ignored message from unexpected source for event: turnstileDebugRay.
-[24735:24735:1224/160620.625474:ERROR:gpu/command_buffer/service/gl_utils.cc:431] [.WebGL-0xc1407f39e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
-[24735:24735:1224/160620.652451:ERROR:gpu/command_buffer/service/gl_utils.cc:431] [.WebGL-0xc1407f39e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+
