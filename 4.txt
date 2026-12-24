@@ -5,3 +5,24 @@ https://debug.challenges.cloudflare.com/
 
 2. Cloudflare Browser Check – בדיקת DNS מאובטח, DNSSEC, TLS ו-ECH:
 https://www.cloudflare.com/ssl/encrypted-sni/
+Secure DNS
+DNSSEC
+TLS1.3
+Secure SNI
+We weren't able to detect whether you
+were using a DNS resolver over secure
+transport. Contact your DNS provider or
+try using 1.1.1.1 for fast & secure DNS.
+Attackers cannot trick you into visiting a
+fake website by manipulating DNS
+responses for domains that are outside
+their control.
+Nobody snooping on the wire can see
+the certificate of the website you made a
+TLS connection to.
+Nobody listening on the wire can see the
+website you made a TLS connection to.
+Learn more
+Learn more
+Learn more
+Learn more
