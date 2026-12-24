@@ -1,7 +1,13 @@
-n: 🇮🇱🇮🇱🇮🇱 [7700742449076948225].mp4
-[download] 100% of    1.53MiB in 00:00:00 at 1.62MiB/s
-@a05456 ➜ /workspaces/S (main) $ ls
- 1   74   DA   browser-agent-playwright-nokk   gemini-cli   package-lock.json   remote-browser   remote-browser-v2  '🇮🇱🇮🇱🇮🇱 [7700742449076948225].mp4'
-@a05456 ➜ /workspaces/S (main) $ 
+Connect via browser: https://t8lfnblv-8090.euw.devtunnels.ms
+Inspect network activity: https://t8lfnblv-8090-inspect.euw.devtunnels.ms
 
-
+Ready to accept connections for tunnel: swift-dog-8ggp69j.euw
+ClientSSH: SshChannel(Type: forwarded-tcpip, Id: 0, RemoteId: 0) send window is full. Waiting for window adjustment before sending.
+ClientSSH: SshChannel(Type: forwarded-tcpip, Id: 0, RemoteId: 0) send window is full. Waiting for window adjustment before sending.
+ClientSSH: SshChannel(Type: forwarded-tcpip, Id: 0, RemoteId: 0) send window is full. Waiting for window adjustment before sending.
+ClientSSH: SshChannel(Type: forwarded-tcpip, Id: 0, RemoteId: 0) send window is full. Waiting for window adjustment before sending.
+ClientSSH: SshChannel(Type: forwarded-tcpip, Id: 1, RemoteId: 1) send window is full. Waiting for window adjustment before sending.
+ClientSSH: SshChannel(Type: forwarded-tcpip, Id: 0, RemoteId: 0) send window is full. Waiting for window adjustment before sending.
+ClientSSH: SshChannel(Type: forwarded-tcpip, Id: 2, RemoteId: 2) send window is full. Waiting for window adjustment before sending.
+ClientSSH: SshChannel(Type: forwarded-tcpip, Id: 2, RemoteId: 2) send window is full. Waiting for window adjustment before sending.
+[live] broadcasting (single) -> /tmp/remote-live-u5gWa2/stream.m3u8
