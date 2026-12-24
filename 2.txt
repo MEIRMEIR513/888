@@ -1,7 +1,5 @@
 #!/usr/bin/env bash
 set -euo pipefail
-# עדכון cloudshell-video והפעלה מחדש ב-Azure Cloud Shell.
+# עדכון cloudshell-video (בחירת כתוביות מהתיקייה) והפעלה מחדש.
 # אחרי ההרצה: רענן את לשונית Web Preview (Ctrl+F5), פורט 8099.
 bash "$HOME/cloudshell-video/restart.sh"
-echo "--- api/files ---"
-curl -s http://127.0.0.1:8099/api/files; echo
