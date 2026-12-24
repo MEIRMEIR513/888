@@ -1,59 +1,40 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# 1) Stop the previous Remote Browser server and its Dev Tunnel.
-pkill -f '[n]ode server.js' 2>/dev/null || true
-pkill -f '[d]evtunnel host -p 8079' 2>/dev/null || true
+# העתקת קובצי ה-MP4 מ-/workspaces/S אל ~/Videos והפעלת remote-video
+# להריץ בטרמינל של אותו GitHub Codespace.
 
-# Stop only the Chrome process that uses this project's profile.
-CHROME_PROFILE="$HOME/rb-profile"
-pkill -f "[c]hrome.*--user-data-dir=${CHROME_PROFILE}" 2>/dev/null || true
-sleep 3
+# 1) העתקת הסרטונים לתיקייה שממנה remote-video מחפש קבצים
+mkdir -p "$HOME/Videos"
+cp -v /workspaces/S/*.mp4 "$HOME/Videos/"
+ls -lh "$HOME/Videos"
 
-# Do not remove Chrome locks while a matching Chrome process is still alive.
-if pgrep -f "[c]hrome.*--user-data-dir=${CHROME_PROFILE}" >/dev/null 2>&1; then
-  echo "ERROR: Chrome is still using ${CHROME_PROFILE}; refusing to remove its lock files."
-  exit 1
-fi
-
-# Clear stale singleton locks left behind by an interrupted Codespace shutdown.
-rm -f "${CHROME_PROFILE}/SingletonLock" "${CHROME_PROFILE}/SingletonSocket" "${CHROME_PROFILE}/SingletonCookie"
-sleep 2
-
-# 2) Clear this terminal display.
-printf '\\033c'
-
-# 3) Install audio dependencies required for FFmpeg browser-audio streaming.
-sudo apt-get update
-sudo apt-get install -y ffmpeg pulseaudio
-
-# 4) Start PulseAudio for the current user session.
-pulseaudio --start --exit-idle-time=-1
-pactl load-module module-null-sink sink_name=rb_audio sink_properties=device.description=RemoteBrowserAudio >/dev/null 2>&1 || true
-
-# 5) Get the updated HTTP-only branch in its own workspace directory.
-WORKDIR="/workspaces/remote-browser"
-mkdir -p /workspaces
-
+# 2) הורדה או עדכון של ריפו remote-video
+WORKDIR="/workspaces/remote-video"
 if [ -d "$WORKDIR/.git" ]; then
   cd "$WORKDIR"
   REMOTE="$(git remote get-url origin)"
   case "$REMOTE" in
-    https://github.com/MEIRMEIR513/remote-browser|https://github.com/MEIRMEIR513/remote-browser.git|git@github.com:MEIRMEIR513/remote-browser.git)
+    https://github.com/MEIRMEIR513/remote-video|https://github.com/MEIRMEIR513/remote-video.git|git@github.com:MEIRMEIR513/remote-video.git)
       ;;
     *)
-      echo "ERROR: $WORKDIR is a different Git repository ($REMOTE). Stopping to avoid changing it."
+      echo "ERROR: $WORKDIR is a different Git repository ($REMOTE). Stopping."
       exit 1
       ;;
   esac
-  git fetch origin
-  git switch http-devtunnel 2>/dev/null || git switch --track -c http-devtunnel origin/http-devtunnel
-  git pull --ff-only origin http-devtunnel
+  git pull --ff-only origin main
 else
-  git clone --branch http-devtunnel https://github.com/MEIRMEIR513/remote-browser.git "$WORKDIR"
+  git clone https://github.com/MEIRMEIR513/remote-video.git "$WORKDIR"
   cd "$WORKDIR"
 fi
 
-# 6) Install/update Node dependencies, ensure Chrome is installed, start the HTTP server,
-#    and publish the Dev Tunnel. The script may ask you to sign in to Microsoft Dev Tunnels.
-bash install-http.sh
+# 3) עצירת שרת remote-video קודם על פורט 8080, אם רץ
+fuser -k 8080/tcp 2>/dev/null || true
+sleep 1
+
+# 4) הפעלת השרת. הוא ידפיס כתובת עם טוקן, למשל:
+#    http://127.0.0.1:8080/?token=XXXX
+#    ב-Codespace: פתח את לשונית Ports, לחץ על פורט 8080,
+#    והוסף בסוף הכתובת את ?token=XXXX שהשרת הדפיס.
+echo "Starting remote-video on port 8080, serving $HOME/Videos"
+VIDEO_DIR="$HOME/Videos" PORT=8080 node server.js
