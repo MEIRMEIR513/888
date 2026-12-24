@@ -7,9 +7,17 @@ pkill -f '[d]evtunnel host -p 8079' 2>/dev/null || true
 sleep 2
 
 # 2) Clear this terminal display.
-printf '\033c'
+printf '\\033c'
 
-# 3) Get the updated HTTP-only branch in its own workspace directory.
+# 3) Install audio dependencies required for FFmpeg browser-audio streaming.
+sudo apt-get update
+sudo apt-get install -y ffmpeg pulseaudio
+
+# 4) Start PulseAudio for the current user session.
+pulseaudio --start --exit-idle-time=-1
+pactl load-module module-null-sink sink_name=rb_audio sink_properties=device.description=RemoteBrowserAudio >/dev/null 2>&1 || true
+
+# 5) Get the updated HTTP-only branch in its own workspace directory.
 WORKDIR="/workspaces/remote-browser"
 mkdir -p /workspaces
 
@@ -32,6 +40,6 @@ else
   cd "$WORKDIR"
 fi
 
-# 4) Install/update dependencies, start Chrome + HTTP server, and publish the Dev Tunnel.
-# The script may ask you to sign in to Microsoft Dev Tunnels.
+# 6) Install/update Node dependencies, ensure Chrome is installed, start the HTTP server,
+#    and publish the Dev Tunnel. The script may ask you to sign in to Microsoft Dev Tunnels.
 bash install-http.sh
