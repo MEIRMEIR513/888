@@ -3,8 +3,6 @@
 
 set -e
 
-cd "$HOME"
-
 # עצירת שרת Remote Browser ו-Dev Tunnel ישנים
 pkill -f '[n]ode server.js' 2>/dev/null || true
 pkill -f '[d]evtunnel host -p 8079' 2>/dev/null || true
@@ -22,8 +20,21 @@ fi
 
 rm -f "$CHROME_PROFILE/SingletonLock" "$CHROME_PROFILE/SingletonSocket" "$CHROME_PROFILE/SingletonCookie"
 
+# איתור תיקיית הפרויקט: קודם נתיב ה-Codespace שנמצא, ואז נתיב הבית
+if [ -d "/workspaces/remote-browser/.git" ]; then
+  PROJECT_DIR="/workspaces/remote-browser"
+elif [ -d "$HOME/remote-browser/.git" ]; then
+  PROJECT_DIR="$HOME/remote-browser"
+else
+  echo "ERROR: לא נמצאה תיקיית remote-browser."
+  echo "בדוק את הנתיב בעזרת: pwd; ls -la /workspaces"
+  exit 1
+fi
+
+cd "$PROJECT_DIR"
+echo "Project directory: $PROJECT_DIR"
+
 # עדכון הקוד לענף שבו נשמר תיקון Chrome
-cd "$HOME/remote-browser"
 git fetch origin
 git checkout http-devtunnel
 git pull --ff-only origin http-devtunnel
