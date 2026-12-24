@@ -1,17 +1,7 @@
 #!/usr/bin/env bash
-# אבחון: למה הנגן לא רואה את הסרט שב-~/Videos, ואז הפעלה מחדש.
-# להריץ בטרמינל של Azure Cloud Shell, ולהדביק את הפלט ל-888/1.txt.
-
-echo "HOME=$HOME"
-echo "--- ls ~/Videos ---"
-ls -la "$HOME/Videos"
-echo "--- health ---"
-curl -s http://127.0.0.1:8099/api/health; echo
-echo "--- api/files ---"
-curl -s http://127.0.0.1:8099/api/files; echo
-echo "--- server.log (last 20) ---"
-tail -20 "$HOME/cloudshell-video/server.log" 2>/dev/null || echo "no log"
-echo "--- restarting server ---"
+set -euo pipefail
+# עדכון cloudshell-video והפעלה מחדש ב-Azure Cloud Shell.
+# אחרי ההרצה: רענן את לשונית Web Preview (Ctrl+F5), פורט 8099.
 bash "$HOME/cloudshell-video/restart.sh"
-echo "--- api/files after restart ---"
+echo "--- api/files ---"
 curl -s http://127.0.0.1:8099/api/files; echo
