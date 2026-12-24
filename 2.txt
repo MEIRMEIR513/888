@@ -1,5 +1,20 @@
 #!/usr/bin/env bash
 set -euo pipefail
-# עדכון cloudshell-video (נגינה במקביל להמרה) והפעלה מחדש.
-# אחרי ההרצה: רענן את לשונית Web Preview (Ctrl+F5), פורט 8099.
+# עדכון cloudshell-video, המרת כל הקבצים הלא-נתמכים, והפעלת הנגן.
+# להריץ בטרמינל של Azure Cloud Shell.
+
+# 1) עדכון הפרויקט
+if [ -d "$HOME/cloudshell-video/.git" ]; then
+  git -C "$HOME/cloudshell-video" pull --ff-only
+else
+  git clone https://github.com/MEIRMEIR513/cloudshell-video.git "$HOME/cloudshell-video"
+fi
+
+# 2) קודם רואים מה נתמך ומה יומר (בלי להמיר)
+bash "$HOME/cloudshell-video/convert-all.sh" --dry-run
+
+# 3) המרה בפועל: נוצר <שם>.converted.mp4 ליד כל מקור לא-נתמך
+bash "$HOME/cloudshell-video/convert-all.sh"
+
+# 4) הפעלת הנגן, ואז Web Preview פורט 8099 (רענון Ctrl+F5)
 bash "$HOME/cloudshell-video/restart.sh"
