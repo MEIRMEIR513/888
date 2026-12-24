@@ -1,4 +1,4 @@
-@a05456 ➜ /workspaces/remote-browser (http-devtunnel) $ של Remote Browser אחרי עדכון תיקון Chrome
+(main) $ # הפעלה מחדש של Remote Browser אחרי עדכון תיקון Chrome
 # להריץ בטרמינל של אותו GitHub Codespace.
 
 set -e
@@ -31,7 +31,7 @@ git pull --ff-only origin http-devtunnel
 # התקנת/בדיקת התלויות, הפעלת PulseAudio ו-FFmpeg,
 # הפעלת השרת ופתיחת Dev Tunnel
 bash install-http.sh
--bash: של: command not found
+-bash: cd: /home/codespace/remote-browser: No such file or directory
 Connection to localhost closed.
-shell closed: exit status 127
+shell closed: exit status 1
 wrytzmh [ ~ ]$ 
