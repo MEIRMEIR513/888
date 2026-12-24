@@ -11,3 +11,4 @@ ClientSSH: SshChannel(Type: forwarded-tcpip, Id: 0, RemoteId: 0) send window is 
 ClientSSH: SshChannel(Type: forwarded-tcpip, Id: 2, RemoteId: 2) send window is full. Waiting for window adjustment before sending.
 ClientSSH: SshChannel(Type: forwarded-tcpip, Id: 2, RemoteId: 2) send window is full. Waiting for window adjustment before sending.
 [live] broadcasting (single) -> /tmp/remote-live-u5gWa2/stream.m3u8
+עיין גם בhttps://github.com/MEIRMEIR513/888/blob/main/%E2%80%8F%E2%80%8F%D7%9C%D7%9B%D7%99%D7%93%D7%94.PNG יש שם צילום מסך
