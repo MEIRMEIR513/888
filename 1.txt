@@ -1,50 +1,22 @@
+Hosting port: 8079
+Connect via browser: https://l844nb7s-8079.euw.devtunnels.ms
+Inspect network activity: https://l844nb7s-8079-inspect.euw.devtunnels.ms
 
-Ready to accept connections for tunnel: happy-river-d1shsgm.euw
+Ready to accept connections for tunnel: amusing-ocean-kzsrtvt.euw
 [http] page /
 [cloudflare:response] 200  https://debug.challenges.cloudflare.com/
 [cloudflare:response] 200  https://challenges.cloudflare.com/turnstile/v0/g/17ee31ac63b7/api.js
 [cloudflare:response] 200  https://challenges.cloudflare.com/turnstile/v0/g/17ee31ac63b7/api.js
-[cloudflare:response] 200  https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/mqmti/0x4AAAAAABFlBOxeiHIxst8q/dark/fbE/new/normal?lang=auto
+[cloudflare:response] 200  https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/jvn9h/0x4AAAAAABFlBOxeiHIxst8q/dark/fbE/new/normal?lang=auto
 [page:console] warning [Cloudflare Turnstile] Ignored message from unexpected source for event: turnstileDebugRay.
 [cloudflare:response] 200  https://debug.challenges.cloudflare.com/api/check
-[23002:23002:1224/160028.068511:ERROR:gpu/command_buffer/service/gles2_cmd_decoder_passthrough.cc:1339] []Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content.
-[browser:log] warning []Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content. https://debug.challenges.cloudflare.com/
 [cloudflare:response] 400  https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/orchestrate/jsch/v1
 [browser:log] error Failed to load resource: the server responded with a status of 400 () https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/orchestrate/jsch/v1
-[23002:23002:1224/160031.300155:ERROR:gpu/command_buffer/service/gles2_cmd_decoder_passthrough.cc:1339] []Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content.
-[23002:23002:1224/160031.309866:ERROR:gpu/command_buffer/service/gles2_cmd_decoder_passthrough.cc:1339] []Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content.
-[23002:23002:1224/160031.315453:ERROR:gpu/command_buffer/service/gles2_cmd_decoder_passthrough.cc:1339] []Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content.
-[23002:23002:1224/160031.383386:ERROR:gpu/command_buffer/service/gl_utils.cc:431] [.WebGL-0x164c07391800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
-[23002:23002:1224/160031.427008:ERROR:gpu/command_buffer/service/gl_utils.cc:431] [.WebGL-0x164c07391800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[24735:24735:1224/160602.996245:ERROR:gpu/command_buffer/service/gl_utils.cc:431] [.WebGL-0xc1404f5aa00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[24735:24735:1224/160603.055936:ERROR:gpu/command_buffer/service/gl_utils.cc:431] [.WebGL-0xc1404f5aa00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
 [cloudflare:response] 200  https://debug.challenges.cloudflare.com/api/log
-[browser:log] warning Unrecognized feature: 'web-share'. https://www.google.com/xjs/_/js/k=xjs.s.iw.BAxGTadQq50.2023.O/am=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAgQABAAACQAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAQAAAACQAAAAAAAAAAAAAAgAAEIAAAAAEAAAgAAACAAQCAAAACgAgAAABAAQAAAAAAAAAAAAAAAAAAAAAAAgggAACABAEAAAAgAADwDwIAAAAUAAAAAAAAAwIAAAAAAAAAAAAAAAAAAAAAAAAAAACACACAAQAAAAAAsAAAAAAAQAAAQAAQEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAgAAAAAIACAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAACAAAAAAAUAAAAAAAAEAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAACDwAwAAEAAAAAAAAACAAAAAAAAAAAAAAAAQAAgAAAAAAABgAAAASAAAAAAH4PEAQwQFAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEogHkgCQgAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFDRU7YGAAQ/d=0/dg=0/rs=ACT90oG8z8hwr2FGQ115BeQlBwDpGjYcXQ/cb=loaded_h_0/pc=1/m=sy3fd,P10Owf,sy1ud,gSZvdb,WlNQGd,sy5rb,sy2q1,sy10z,sy110,sy10x,sy3f7,sy3f6,VD4Qme,sy5sv,TmFfhf,sy2ix,CR7Ufe,R9Ulx,sy2iv,J1A7Od,GleZL,sy2iy,l1Owbf,sy2iu,Dq2Yjb,sy2j2,sy2j1,sy2iz,sy1xn,NVlnE,sy2j4,sy2j3,qmdEUe,sy2j6,sy2j5,UqGwg,sy1ut,sy1uq,qcH9Lc,sy1uw,sy1uv,TQYZRb,gCngrf,sy1uy,pjDTFb,sy1vn,sy1vm,sA1ssc,sy1v2,O9SqHb,sy1v5,khkNpe?cb=121509378&xjs=s4
-[23002:23002:1224/160044.576676:ERROR:gpu/command_buffer/service/gles2_cmd_decoder_passthrough.cc:1339] []Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content.
-[23002:23002:1224/160045.784137:ERROR:gpu/command_buffer/service/gles2_cmd_decoder_passthrough.cc:1339] []Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content.
-[cloudflare:response] 200  https://debug.challenges.cloudflare.com/
-[cloudflare:response] 200  https://challenges.cloudflare.com/turnstile/v0/g/17ee31ac63b7/api.js
-[cloudflare:response] 200  https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/hj5ah/0x4AAAAAABFlBOxeiHIxst8q/dark/fbE/new/normal?lang=auto
-[page:console] warning [Cloudflare Turnstile] Ignored message from unexpected source for event: turnstileDebugRay.
-[cloudflare:response] 200  https://debug.challenges.cloudflare.com/api/check
-[23002:23002:1224/160048.974048:ERROR:gpu/command_buffer/service/gles2_cmd_decoder_passthrough.cc:1339] []Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content.
-[browser:log] warning []Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content. https://debug.challenges.cloudflare.com/
-[cloudflare:response] 400  https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/orchestrate/jsch/v1
-[browser:log] error Failed to load resource: the server responded with a status of 400 () https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/orchestrate/jsch/v1
-[cloudflare:response] 200  https://debug.challenges.cloudflare.com/api/log
-[23002:23002:1224/160052.951819:ERROR:gpu/command_buffer/service/gles2_cmd_decoder_passthrough.cc:1339] []Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content.
-[23002:23002:1224/160052.966820:ERROR:gpu/command_buffer/service/gles2_cmd_decoder_passthrough.cc:1339] []Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content.
-[23002:23002:1224/160052.977942:ERROR:gpu/command_buffer/service/gles2_cmd_decoder_passthrough.cc:1339] []Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content.
-[23002:23002:1224/160053.029298:ERROR:gpu/command_buffer/service/gl_utils.cc:431] [.WebGL-0x164c0b328800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
-[23002:23002:1224/160053.059598:ERROR:gpu/command_buffer/service/gl_utils.cc:431] [.WebGL-0x164c0b328800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
 [page:console] warning [Cloudflare Turnstile] Error: 600010.
-[cloudflare:response] 200  https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rchCk3hdd7fmrN8ytlULnUN_14lbTC1Bmz-9giQ88uVv7QD2B-eA7R4WAZPQ7U0Kom0JdHWqbV0rB1HPwLQyIHLZLV7Wdlo0kQ/hj5ah/0x4AAAAAABFlBOxeiHIxst8q/dark/fbE/failure_retry/normal?lang=auto
+[cloudflare:response] 200  https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rchClZXTUTQfuSEKMMzXtj0oEyH1P68d5gjhLmEGT_v0J4xAAjWmN1cB-_FHrH_o9-Xka5APggWcnDzWm9kFPzYqH6kNcVJyI0/jvn9h/0x4AAAAAABFlBOxeiHIxst8q/dark/fbE/failure_retry/normal?lang=auto
 [page:console] warning [Cloudflare Turnstile] Ignored message from unexpected source for event: turnstileDebugRay.
-[23002:23002:1224/160110.458808:ERROR:gpu/command_buffer/service/gles2_cmd_decoder_passthrough.cc:1339] []Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content.
-[23002:23002:1224/160110.466139:ERROR:gpu/command_buffer/service/gles2_cmd_decoder_passthrough.cc:1339] []Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content.
-[23002:23002:1224/160110.471436:ERROR:gpu/command_buffer/service/gles2_cmd_decoder_passthrough.cc:1339] []Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content.
-Warning: maxDynamicUniformBuffersPerPipelineLayout artificially reduced from 500000 to 16 to fit dynamic offset allocation limit.
-Warning: maxDynamicStorageBuffersPerPipelineLayout artificially reduced from 500000 to 16 to fit dynamic offset allocation limit.
-Warning: maxDynamicUniformBuffersPerPipelineLayout artificially reduced from 72 to 16 to fit dynamic offset allocation limit.
-Warning: maxDynamicStorageBuffersPerPipelineLayout artificially reduced from 64 to 16 to fit dynamic offset allocation limit.
-[23002:23002:1224/160235.570607:ERROR:gpu/command_buffer/service/gles2_cmd_decoder_passthrough.cc:1339] []Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content.
-[23002:23002:1224/160235.584009:ERROR:gpu/command_buffer/service/gles2_cmd_decoder_passthrough.cc:1339] []Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content.
-[23002:23002:1224/160235.592466:ERROR:gpu/command_buffer/service/gles2_cmd_decoder_passthrough.cc:1339] []Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content.
+[24735:24735:1224/160620.625474:ERROR:gpu/command_buffer/service/gl_utils.cc:431] [.WebGL-0xc1407f39e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[24735:24735:1224/160620.652451:ERROR:gpu/command_buffer/service/gl_utils.cc:431] [.WebGL-0xc1407f39e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
