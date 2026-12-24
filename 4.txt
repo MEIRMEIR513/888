@@ -1,0 +1,7 @@
+בדיקות Cloudflare
+
+1. Cloudflare Challenge Debug:
+https://debug.challenges.cloudflare.com/
+
+2. Cloudflare Browser Check – בדיקת DNS מאובטח, DNSSEC, TLS ו-ECH:
+https://www.cloudflare.com/ssl/encrypted-sni/
