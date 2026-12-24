@@ -1,14 +1,1052 @@
-Connect via browser: https://t8lfnblv-8090.euw.devtunnels.ms
-Inspect network activity: https://t8lfnblv-8090-inspect.euw.devtunnels.ms
-
-Ready to accept connections for tunnel: swift-dog-8ggp69j.euw
-ClientSSH: SshChannel(Type: forwarded-tcpip, Id: 0, RemoteId: 0) send window is full. Waiting for window adjustment before sending.
-ClientSSH: SshChannel(Type: forwarded-tcpip, Id: 0, RemoteId: 0) send window is full. Waiting for window adjustment before sending.
-ClientSSH: SshChannel(Type: forwarded-tcpip, Id: 0, RemoteId: 0) send window is full. Waiting for window adjustment before sending.
-ClientSSH: SshChannel(Type: forwarded-tcpip, Id: 0, RemoteId: 0) send window is full. Waiting for window adjustment before sending.
-ClientSSH: SshChannel(Type: forwarded-tcpip, Id: 1, RemoteId: 1) send window is full. Waiting for window adjustment before sending.
-ClientSSH: SshChannel(Type: forwarded-tcpip, Id: 0, RemoteId: 0) send window is full. Waiting for window adjustment before sending.
-ClientSSH: SshChannel(Type: forwarded-tcpip, Id: 2, RemoteId: 2) send window is full. Waiting for window adjustment before sending.
-ClientSSH: SshChannel(Type: forwarded-tcpip, Id: 2, RemoteId: 2) send window is full. Waiting for window adjustment before sending.
-[live] broadcasting (single) -> /tmp/remote-live-u5gWa2/stream.m3u8
-עיין גם בhttps://github.com/MEIRMEIR513/888/blob/main/%E2%80%8F%E2%80%8F%D7%9C%D7%9B%D7%99%D7%93%D7%94.PNG יש שם צילום מסך
+wfapi.internal.netfree.link:12001/static/go-install-wifree.js?_=8348fd9ee6:1  Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED
+ [NetFree Inspector] content script active on https://netfree.link/misc/go-payment.html?v=3
+ [NetFree Inspector] content script active on https://netfree.link/card/
+/live/seg1_00001.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00002.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00003.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00004.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00004.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00004.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00004.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00001.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00002.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00003.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00004.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00005.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00006.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00006.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00001.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00002.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00003.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00004.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00005.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00006.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00007.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00001.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00008.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00009.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00010.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00010.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00010.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00010.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00001.ts:1  Failed to load resource: the server responded with a status of 404 (Not Found)
+/live/seg1_00010.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00011.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00012.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00012.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00012.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00012.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00011.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00011.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00012.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00013.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00013.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00013.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00013.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00013.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00013.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00014.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00015.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00015.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00015.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00015.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00014.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00015.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00016.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00017.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00017.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00017.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00017.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00016.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00017.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00018.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00019.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00019.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00019.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00019.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00018.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00019.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+seg1_00020.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00021.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+seg1_00020.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00021.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00022.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00022.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00022.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00022.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00022.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+seg1_00020.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00021.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00022.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00023.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00023.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00023.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00023.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+seg1_00020.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00023.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00024.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00025.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00025.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00025.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00024.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+seg1_00020.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+/live/seg1_00026.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+seg1_00027.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+seg1_00028.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+seg1_00028.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+seg1_00028.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+seg1_00028.ts:1  Failed to load resource: the server responded with a status of 418 (Blocked by NetFree)
+xhr-loader.ts:165  GET https://mjnt2mk8-8090.euw.devtunnels.ms/live/seg1_00020.ts 418 (Blocked by NetFree)
+(anonymous) @ xhr-loader.ts:165
+(anonymous) @ xhr-loader.ts:124
+(anonymous) @ xhr-loader.ts:82
+(anonymous) @ fragment-loader.ts:100
+(anonymous) @ fragment-loader.ts:67
+(anonymous) @ base-stream-controller.ts:787
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+(anonymous) @ stream-controller.ts:161
+(anonymous) @ hls.ts:434
+(anonymous) @ hls.ts:433
+(anonymous) @ (index):59
+xhr-loader.ts:165  GET https://mjnt2mk8-8090.euw.devtunnels.ms/live/seg1_00027.ts 418 (Blocked by NetFree)
+(anonymous) @ xhr-loader.ts:165
+(anonymous) @ xhr-loader.ts:124
+(anonymous) @ xhr-loader.ts:82
+(anonymous) @ fragment-loader.ts:100
+(anonymous) @ fragment-loader.ts:67
+(anonymous) @ base-stream-controller.ts:787
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setTimeout
+(anonymous) @ task-loop.ts:119
+(anonymous) @ base-stream-controller.ts:1585
+(anonymous) @ stream-controller.ts:900
+(anonymous) @ index.js:203
+(anonymous) @ hls.ts:310
+(anonymous) @ hls.ts:321
+(anonymous) @ base-stream-controller.ts:853
+(anonymous) @ base-stream-controller.ts:799
+Promise.catch
+(anonymous) @ base-stream-controller.ts:799
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+(anonymous) @ stream-controller.ts:161
+(anonymous) @ hls.ts:434
+(anonymous) @ hls.ts:433
+(anonymous) @ (index):59
+xhr-loader.ts:165  GET https://mjnt2mk8-8090.euw.devtunnels.ms/live/seg1_00028.ts 418 (Blocked by NetFree)
+(anonymous) @ xhr-loader.ts:165
+(anonymous) @ xhr-loader.ts:124
+(anonymous) @ xhr-loader.ts:82
+(anonymous) @ fragment-loader.ts:100
+(anonymous) @ fragment-loader.ts:67
+(anonymous) @ base-stream-controller.ts:787
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setTimeout
+(anonymous) @ task-loop.ts:119
+(anonymous) @ base-stream-controller.ts:1585
+(anonymous) @ stream-controller.ts:900
+(anonymous) @ index.js:203
+(anonymous) @ hls.ts:310
+(anonymous) @ hls.ts:321
+(anonymous) @ base-stream-controller.ts:853
+(anonymous) @ base-stream-controller.ts:799
+Promise.catch
+(anonymous) @ base-stream-controller.ts:799
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setTimeout
+(anonymous) @ task-loop.ts:119
+(anonymous) @ base-stream-controller.ts:1585
+(anonymous) @ stream-controller.ts:900
+(anonymous) @ index.js:203
+(anonymous) @ hls.ts:310
+(anonymous) @ hls.ts:321
+(anonymous) @ base-stream-controller.ts:853
+(anonymous) @ base-stream-controller.ts:799
+Promise.catch
+(anonymous) @ base-stream-controller.ts:799
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+(anonymous) @ stream-controller.ts:161
+(anonymous) @ hls.ts:434
+(anonymous) @ hls.ts:433
+(anonymous) @ (index):59
+xhr-loader.ts:165  GET https://mjnt2mk8-8090.euw.devtunnels.ms/live/seg1_00029.ts 418 (Blocked by NetFree)
+(anonymous) @ xhr-loader.ts:165
+(anonymous) @ xhr-loader.ts:124
+(anonymous) @ xhr-loader.ts:82
+(anonymous) @ fragment-loader.ts:100
+(anonymous) @ fragment-loader.ts:67
+(anonymous) @ base-stream-controller.ts:787
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setInterval
+(anonymous) @ task-loop.ts:68
+(anonymous) @ stream-controller.ts:127
+(anonymous) @ hls.ts:434
+(anonymous) @ hls.ts:433
+(anonymous) @ (index):59
+xhr-loader.ts:165  GET https://mjnt2mk8-8090.euw.devtunnels.ms/live/seg1_00029.ts 418 (Blocked by NetFree)
+(anonymous) @ xhr-loader.ts:165
+(anonymous) @ xhr-loader.ts:124
+(anonymous) @ xhr-loader.ts:82
+(anonymous) @ fragment-loader.ts:100
+(anonymous) @ fragment-loader.ts:67
+(anonymous) @ base-stream-controller.ts:787
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setTimeout
+(anonymous) @ task-loop.ts:119
+(anonymous) @ base-stream-controller.ts:1585
+(anonymous) @ stream-controller.ts:900
+(anonymous) @ index.js:203
+(anonymous) @ hls.ts:310
+(anonymous) @ hls.ts:321
+(anonymous) @ base-stream-controller.ts:853
+(anonymous) @ base-stream-controller.ts:799
+Promise.catch
+(anonymous) @ base-stream-controller.ts:799
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setInterval
+(anonymous) @ task-loop.ts:68
+(anonymous) @ stream-controller.ts:127
+(anonymous) @ hls.ts:434
+(anonymous) @ hls.ts:433
+(anonymous) @ (index):59
+xhr-loader.ts:165  GET https://mjnt2mk8-8090.euw.devtunnels.ms/live/seg1_00028.ts 418 (Blocked by NetFree)
+(anonymous) @ xhr-loader.ts:165
+(anonymous) @ xhr-loader.ts:124
+(anonymous) @ xhr-loader.ts:82
+(anonymous) @ fragment-loader.ts:100
+(anonymous) @ fragment-loader.ts:67
+(anonymous) @ base-stream-controller.ts:787
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setInterval
+(anonymous) @ task-loop.ts:68
+(anonymous) @ stream-controller.ts:127
+(anonymous) @ hls.ts:434
+(anonymous) @ hls.ts:433
+(anonymous) @ (index):59
+xhr-loader.ts:165  GET https://mjnt2mk8-8090.euw.devtunnels.ms/live/seg1_00029.ts 418 (Blocked by NetFree)
+(anonymous) @ xhr-loader.ts:165
+(anonymous) @ xhr-loader.ts:124
+(anonymous) @ xhr-loader.ts:82
+(anonymous) @ fragment-loader.ts:100
+(anonymous) @ fragment-loader.ts:67
+(anonymous) @ base-stream-controller.ts:787
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setTimeout
+(anonymous) @ task-loop.ts:119
+(anonymous) @ base-stream-controller.ts:1585
+(anonymous) @ stream-controller.ts:900
+(anonymous) @ index.js:203
+(anonymous) @ hls.ts:310
+(anonymous) @ hls.ts:321
+(anonymous) @ base-stream-controller.ts:853
+(anonymous) @ base-stream-controller.ts:799
+Promise.catch
+(anonymous) @ base-stream-controller.ts:799
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setInterval
+(anonymous) @ task-loop.ts:68
+(anonymous) @ stream-controller.ts:127
+(anonymous) @ hls.ts:434
+(anonymous) @ hls.ts:433
+(anonymous) @ (index):59
+xhr-loader.ts:165  GET https://mjnt2mk8-8090.euw.devtunnels.ms/live/seg1_00029.ts 418 (Blocked by NetFree)
+(anonymous) @ xhr-loader.ts:165
+(anonymous) @ xhr-loader.ts:124
+(anonymous) @ xhr-loader.ts:82
+(anonymous) @ fragment-loader.ts:100
+(anonymous) @ fragment-loader.ts:67
+(anonymous) @ base-stream-controller.ts:787
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+(anonymous) @ stream-controller.ts:161
+(anonymous) @ hls.ts:434
+(anonymous) @ hls.ts:433
+(anonymous) @ (index):59
+setTimeout
+(anonymous) @ (index):59
+(anonymous) @ index.js:203
+(anonymous) @ hls.ts:310
+(anonymous) @ hls.ts:321
+(anonymous) @ base-stream-controller.ts:853
+(anonymous) @ base-stream-controller.ts:799
+Promise.catch
+(anonymous) @ base-stream-controller.ts:799
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setTimeout
+(anonymous) @ task-loop.ts:119
+(anonymous) @ base-stream-controller.ts:1585
+(anonymous) @ stream-controller.ts:900
+(anonymous) @ index.js:203
+(anonymous) @ hls.ts:310
+(anonymous) @ hls.ts:321
+(anonymous) @ base-stream-controller.ts:853
+(anonymous) @ base-stream-controller.ts:799
+Promise.catch
+(anonymous) @ base-stream-controller.ts:799
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setInterval
+(anonymous) @ task-loop.ts:68
+(anonymous) @ stream-controller.ts:127
+(anonymous) @ hls.ts:434
+(anonymous) @ hls.ts:433
+(anonymous) @ (index):59
+xhr-loader.ts:165  GET https://mjnt2mk8-8090.euw.devtunnels.ms/live/seg1_00030.ts 418 (Blocked by NetFree)
+(anonymous) @ xhr-loader.ts:165
+(anonymous) @ xhr-loader.ts:124
+(anonymous) @ xhr-loader.ts:82
+(anonymous) @ fragment-loader.ts:100
+(anonymous) @ fragment-loader.ts:67
+(anonymous) @ base-stream-controller.ts:787
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setTimeout
+(anonymous) @ task-loop.ts:119
+(anonymous) @ base-stream-controller.ts:1585
+(anonymous) @ stream-controller.ts:900
+(anonymous) @ index.js:203
+(anonymous) @ hls.ts:310
+(anonymous) @ hls.ts:321
+(anonymous) @ base-stream-controller.ts:853
+(anonymous) @ base-stream-controller.ts:799
+Promise.catch
+(anonymous) @ base-stream-controller.ts:799
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+(anonymous) @ stream-controller.ts:161
+(anonymous) @ hls.ts:434
+(anonymous) @ hls.ts:433
+(anonymous) @ (index):59
+setTimeout
+(anonymous) @ (index):59
+(anonymous) @ index.js:203
+(anonymous) @ hls.ts:310
+(anonymous) @ hls.ts:321
+(anonymous) @ base-stream-controller.ts:853
+(anonymous) @ base-stream-controller.ts:799
+Promise.catch
+(anonymous) @ base-stream-controller.ts:799
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setTimeout
+(anonymous) @ task-loop.ts:119
+(anonymous) @ base-stream-controller.ts:1585
+(anonymous) @ stream-controller.ts:900
+(anonymous) @ index.js:203
+(anonymous) @ hls.ts:310
+(anonymous) @ hls.ts:321
+(anonymous) @ base-stream-controller.ts:853
+(anonymous) @ base-stream-controller.ts:799
+Promise.catch
+(anonymous) @ base-stream-controller.ts:799
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setInterval
+(anonymous) @ task-loop.ts:68
+(anonymous) @ stream-controller.ts:127
+(anonymous) @ hls.ts:434
+(anonymous) @ hls.ts:433
+(anonymous) @ (index):59
+xhr-loader.ts:165  GET https://mjnt2mk8-8090.euw.devtunnels.ms/live/seg1_00031.ts 418 (Blocked by NetFree)
+(anonymous) @ xhr-loader.ts:165
+(anonymous) @ xhr-loader.ts:124
+(anonymous) @ xhr-loader.ts:82
+(anonymous) @ fragment-loader.ts:100
+(anonymous) @ fragment-loader.ts:67
+(anonymous) @ base-stream-controller.ts:787
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setTimeout
+(anonymous) @ task-loop.ts:119
+(anonymous) @ base-stream-controller.ts:1585
+(anonymous) @ stream-controller.ts:900
+(anonymous) @ index.js:203
+(anonymous) @ hls.ts:310
+(anonymous) @ hls.ts:321
+(anonymous) @ base-stream-controller.ts:853
+(anonymous) @ base-stream-controller.ts:799
+Promise.catch
+(anonymous) @ base-stream-controller.ts:799
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setTimeout
+(anonymous) @ task-loop.ts:119
+(anonymous) @ base-stream-controller.ts:1585
+(anonymous) @ stream-controller.ts:900
+(anonymous) @ index.js:203
+(anonymous) @ hls.ts:310
+(anonymous) @ hls.ts:321
+(anonymous) @ base-stream-controller.ts:853
+(anonymous) @ base-stream-controller.ts:799
+Promise.catch
+(anonymous) @ base-stream-controller.ts:799
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+(anonymous) @ stream-controller.ts:161
+(anonymous) @ hls.ts:434
+(anonymous) @ hls.ts:433
+(anonymous) @ (index):59
+setTimeout
+(anonymous) @ (index):59
+(anonymous) @ index.js:203
+(anonymous) @ hls.ts:310
+(anonymous) @ hls.ts:321
+(anonymous) @ base-stream-controller.ts:853
+(anonymous) @ base-stream-controller.ts:799
+Promise.catch
+(anonymous) @ base-stream-controller.ts:799
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setTimeout
+(anonymous) @ task-loop.ts:119
+(anonymous) @ base-stream-controller.ts:1585
+(anonymous) @ stream-controller.ts:900
+(anonymous) @ index.js:203
+(anonymous) @ hls.ts:310
+(anonymous) @ hls.ts:321
+(anonymous) @ base-stream-controller.ts:853
+(anonymous) @ base-stream-controller.ts:799
+Promise.catch
+(anonymous) @ base-stream-controller.ts:799
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setInterval
+(anonymous) @ task-loop.ts:68
+(anonymous) @ stream-controller.ts:127
+(anonymous) @ hls.ts:434
+(anonymous) @ hls.ts:433
+(anonymous) @ (index):59
+xhr-loader.ts:165  GET https://mjnt2mk8-8090.euw.devtunnels.ms/live/seg1_00032.ts 418 (Blocked by NetFree)
+(anonymous) @ xhr-loader.ts:165
+(anonymous) @ xhr-loader.ts:124
+(anonymous) @ xhr-loader.ts:82
+(anonymous) @ fragment-loader.ts:100
+(anonymous) @ fragment-loader.ts:67
+(anonymous) @ base-stream-controller.ts:787
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setTimeout
+(anonymous) @ task-loop.ts:119
+(anonymous) @ base-stream-controller.ts:1585
+(anonymous) @ stream-controller.ts:900
+(anonymous) @ index.js:203
+(anonymous) @ hls.ts:310
+(anonymous) @ hls.ts:321
+(anonymous) @ base-stream-controller.ts:853
+(anonymous) @ base-stream-controller.ts:799
+Promise.catch
+(anonymous) @ base-stream-controller.ts:799
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setTimeout
+(anonymous) @ task-loop.ts:119
+(anonymous) @ base-stream-controller.ts:1585
+(anonymous) @ stream-controller.ts:900
+(anonymous) @ index.js:203
+(anonymous) @ hls.ts:310
+(anonymous) @ hls.ts:321
+(anonymous) @ base-stream-controller.ts:853
+(anonymous) @ base-stream-controller.ts:799
+Promise.catch
+(anonymous) @ base-stream-controller.ts:799
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setTimeout
+(anonymous) @ task-loop.ts:119
+(anonymous) @ base-stream-controller.ts:1585
+(anonymous) @ stream-controller.ts:900
+(anonymous) @ index.js:203
+(anonymous) @ hls.ts:310
+(anonymous) @ hls.ts:321
+(anonymous) @ base-stream-controller.ts:853
+(anonymous) @ base-stream-controller.ts:799
+Promise.catch
+(anonymous) @ base-stream-controller.ts:799
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+(anonymous) @ stream-controller.ts:161
+(anonymous) @ hls.ts:434
+(anonymous) @ hls.ts:433
+(anonymous) @ (index):59
+setTimeout
+(anonymous) @ (index):59
+(anonymous) @ index.js:203
+(anonymous) @ hls.ts:310
+(anonymous) @ hls.ts:321
+(anonymous) @ base-stream-controller.ts:853
+(anonymous) @ base-stream-controller.ts:799
+Promise.catch
+(anonymous) @ base-stream-controller.ts:799
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setTimeout
+(anonymous) @ task-loop.ts:119
+(anonymous) @ base-stream-controller.ts:1585
+(anonymous) @ stream-controller.ts:900
+(anonymous) @ index.js:203
+(anonymous) @ hls.ts:310
+(anonymous) @ hls.ts:321
+(anonymous) @ base-stream-controller.ts:853
+(anonymous) @ base-stream-controller.ts:799
+Promise.catch
+(anonymous) @ base-stream-controller.ts:799
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setInterval
+(anonymous) @ task-loop.ts:68
+(anonymous) @ stream-controller.ts:127
+(anonymous) @ hls.ts:434
+(anonymous) @ hls.ts:433
+(anonymous) @ (index):59
+xhr-loader.ts:165  GET https://mjnt2mk8-8090.euw.devtunnels.ms/live/seg1_00032.ts 418 (Blocked by NetFree)
+(anonymous) @ xhr-loader.ts:165
+(anonymous) @ xhr-loader.ts:124
+(anonymous) @ xhr-loader.ts:82
+(anonymous) @ fragment-loader.ts:100
+(anonymous) @ fragment-loader.ts:67
+(anonymous) @ base-stream-controller.ts:787
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setTimeout
+(anonymous) @ task-loop.ts:119
+(anonymous) @ base-stream-controller.ts:1585
+(anonymous) @ stream-controller.ts:900
+(anonymous) @ index.js:203
+(anonymous) @ hls.ts:310
+(anonymous) @ hls.ts:321
+(anonymous) @ base-stream-controller.ts:853
+(anonymous) @ base-stream-controller.ts:799
+Promise.catch
+(anonymous) @ base-stream-controller.ts:799
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setTimeout
+(anonymous) @ task-loop.ts:119
+(anonymous) @ base-stream-controller.ts:1585
+(anonymous) @ stream-controller.ts:900
+(anonymous) @ index.js:203
+(anonymous) @ hls.ts:310
+(anonymous) @ hls.ts:321
+(anonymous) @ base-stream-controller.ts:853
+(anonymous) @ base-stream-controller.ts:799
+Promise.catch
+(anonymous) @ base-stream-controller.ts:799
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setTimeout
+(anonymous) @ task-loop.ts:119
+(anonymous) @ base-stream-controller.ts:1585
+(anonymous) @ stream-controller.ts:900
+(anonymous) @ index.js:203
+(anonymous) @ hls.ts:310
+(anonymous) @ hls.ts:321
+(anonymous) @ base-stream-controller.ts:853
+(anonymous) @ base-stream-controller.ts:799
+Promise.catch
+(anonymous) @ base-stream-controller.ts:799
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setTimeout
+(anonymous) @ task-loop.ts:119
+(anonymous) @ base-stream-controller.ts:1585
+(anonymous) @ stream-controller.ts:900
+(anonymous) @ index.js:203
+(anonymous) @ hls.ts:310
+(anonymous) @ hls.ts:321
+(anonymous) @ base-stream-controller.ts:853
+(anonymous) @ base-stream-controller.ts:799
+Promise.catch
+(anonymous) @ base-stream-controller.ts:799
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+(anonymous) @ stream-controller.ts:161
+(anonymous) @ hls.ts:434
+(anonymous) @ hls.ts:433
+(anonymous) @ (index):59
+setTimeout
+(anonymous) @ (index):59
+(anonymous) @ index.js:203
+(anonymous) @ hls.ts:310
+(anonymous) @ hls.ts:321
+(anonymous) @ base-stream-controller.ts:853
+(anonymous) @ base-stream-controller.ts:799
+Promise.catch
+(anonymous) @ base-stream-controller.ts:799
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setTimeout
+(anonymous) @ task-loop.ts:119
+(anonymous) @ base-stream-controller.ts:1585
+(anonymous) @ stream-controller.ts:900
+(anonymous) @ index.js:203
+(anonymous) @ hls.ts:310
+(anonymous) @ hls.ts:321
+(anonymous) @ base-stream-controller.ts:853
+(anonymous) @ base-stream-controller.ts:799
+Promise.catch
+(anonymous) @ base-stream-controller.ts:799
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setInterval
+(anonymous) @ task-loop.ts:68
+(anonymous) @ stream-controller.ts:127
+(anonymous) @ hls.ts:434
+(anonymous) @ hls.ts:433
+(anonymous) @ (index):59
+xhr-loader.ts:165  GET https://mjnt2mk8-8090.euw.devtunnels.ms/live/seg1_00032.ts 418 (Blocked by NetFree)
+(anonymous) @ xhr-loader.ts:165
+(anonymous) @ xhr-loader.ts:124
+(anonymous) @ xhr-loader.ts:82
+(anonymous) @ fragment-loader.ts:100
+(anonymous) @ fragment-loader.ts:67
+(anonymous) @ base-stream-controller.ts:787
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setTimeout
+(anonymous) @ task-loop.ts:119
+(anonymous) @ base-stream-controller.ts:1585
+(anonymous) @ stream-controller.ts:900
+(anonymous) @ index.js:203
+(anonymous) @ hls.ts:310
+(anonymous) @ hls.ts:321
+(anonymous) @ base-stream-controller.ts:853
+(anonymous) @ base-stream-controller.ts:799
+Promise.catch
+(anonymous) @ base-stream-controller.ts:799
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setTimeout
+(anonymous) @ task-loop.ts:119
+(anonymous) @ base-stream-controller.ts:1585
+(anonymous) @ stream-controller.ts:900
+(anonymous) @ index.js:203
+(anonymous) @ hls.ts:310
+(anonymous) @ hls.ts:321
+(anonymous) @ base-stream-controller.ts:853
+(anonymous) @ base-stream-controller.ts:799
+Promise.catch
+(anonymous) @ base-stream-controller.ts:799
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setTimeout
+(anonymous) @ task-loop.ts:119
+(anonymous) @ base-stream-controller.ts:1585
+(anonymous) @ stream-controller.ts:900
+(anonymous) @ index.js:203
+(anonymous) @ hls.ts:310
+(anonymous) @ hls.ts:321
+(anonymous) @ base-stream-controller.ts:853
+(anonymous) @ base-stream-controller.ts:799
+Promise.catch
+(anonymous) @ base-stream-controller.ts:799
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setTimeout
+(anonymous) @ task-loop.ts:119
+(anonymous) @ base-stream-controller.ts:1585
+(anonymous) @ stream-controller.ts:900
+(anonymous) @ index.js:203
+(anonymous) @ hls.ts:310
+(anonymous) @ hls.ts:321
+(anonymous) @ base-stream-controller.ts:853
+(anonymous) @ base-stream-controller.ts:799
+Promise.catch
+(anonymous) @ base-stream-controller.ts:799
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setTimeout
+(anonymous) @ task-loop.ts:119
+(anonymous) @ base-stream-controller.ts:1585
+(anonymous) @ stream-controller.ts:900
+(anonymous) @ index.js:203
+(anonymous) @ hls.ts:310
+(anonymous) @ hls.ts:321
+(anonymous) @ base-stream-controller.ts:853
+(anonymous) @ base-stream-controller.ts:799
+Promise.catch
+(anonymous) @ base-stream-controller.ts:799
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+(anonymous) @ stream-controller.ts:161
+(anonymous) @ hls.ts:434
+(anonymous) @ hls.ts:433
+(anonymous) @ (index):59
+setTimeout
+(anonymous) @ (index):59
+(anonymous) @ index.js:203
+(anonymous) @ hls.ts:310
+(anonymous) @ hls.ts:321
+(anonymous) @ base-stream-controller.ts:853
+(anonymous) @ base-stream-controller.ts:799
+Promise.catch
+(anonymous) @ base-stream-controller.ts:799
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setTimeout
+(anonymous) @ task-loop.ts:119
+(anonymous) @ base-stream-controller.ts:1585
+(anonymous) @ stream-controller.ts:900
+(anonymous) @ index.js:203
+(anonymous) @ hls.ts:310
+(anonymous) @ hls.ts:321
+(anonymous) @ base-stream-controller.ts:853
+(anonymous) @ base-stream-controller.ts:799
+Promise.catch
+(anonymous) @ base-stream-controller.ts:799
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setInterval
+(anonymous) @ task-loop.ts:68
+(anonymous) @ stream-controller.ts:127
+(anonymous) @ hls.ts:434
+(anonymous) @ hls.ts:433
+(anonymous) @ (index):59
+xhr-loader.ts:165  GET https://mjnt2mk8-8090.euw.devtunnels.ms/live/seg1_00032.ts 418 (Blocked by NetFree)
+(anonymous) @ xhr-loader.ts:165
+(anonymous) @ xhr-loader.ts:124
+(anonymous) @ xhr-loader.ts:82
+(anonymous) @ fragment-loader.ts:100
+(anonymous) @ fragment-loader.ts:67
+(anonymous) @ base-stream-controller.ts:787
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setTimeout
+(anonymous) @ task-loop.ts:119
+(anonymous) @ base-stream-controller.ts:1585
+(anonymous) @ stream-controller.ts:900
+(anonymous) @ index.js:203
+(anonymous) @ hls.ts:310
+(anonymous) @ hls.ts:321
+(anonymous) @ base-stream-controller.ts:853
+(anonymous) @ base-stream-controller.ts:799
+Promise.catch
+(anonymous) @ base-stream-controller.ts:799
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setTimeout
+(anonymous) @ task-loop.ts:119
+(anonymous) @ base-stream-controller.ts:1585
+(anonymous) @ stream-controller.ts:900
+(anonymous) @ index.js:203
+(anonymous) @ hls.ts:310
+(anonymous) @ hls.ts:321
+(anonymous) @ base-stream-controller.ts:853
+(anonymous) @ base-stream-controller.ts:799
+Promise.catch
+(anonymous) @ base-stream-controller.ts:799
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setTimeout
+(anonymous) @ task-loop.ts:119
+(anonymous) @ base-stream-controller.ts:1585
+(anonymous) @ stream-controller.ts:900
+(anonymous) @ index.js:203
+(anonymous) @ hls.ts:310
+(anonymous) @ hls.ts:321
+(anonymous) @ base-stream-controller.ts:853
+(anonymous) @ base-stream-controller.ts:799
+Promise.catch
+(anonymous) @ base-stream-controller.ts:799
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setTimeout
+(anonymous) @ task-loop.ts:119
+(anonymous) @ base-stream-controller.ts:1585
+(anonymous) @ stream-controller.ts:900
+(anonymous) @ index.js:203
+(anonymous) @ hls.ts:310
+(anonymous) @ hls.ts:321
+(anonymous) @ base-stream-controller.ts:853
+(anonymous) @ base-stream-controller.ts:799
+Promise.catch
+(anonymous) @ base-stream-controller.ts:799
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setTimeout
+(anonymous) @ task-loop.ts:119
+(anonymous) @ base-stream-controller.ts:1585
+(anonymous) @ stream-controller.ts:900
+(anonymous) @ index.js:203
+(anonymous) @ hls.ts:310
+(anonymous) @ hls.ts:321
+(anonymous) @ base-stream-controller.ts:853
+(anonymous) @ base-stream-controller.ts:799
+Promise.catch
+(anonymous) @ base-stream-controller.ts:799
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setTimeout
+(anonymous) @ task-loop.ts:119
+(anonymous) @ base-stream-controller.ts:1585
+(anonymous) @ stream-controller.ts:900
+(anonymous) @ index.js:203
+(anonymous) @ hls.ts:310
+(anonymous) @ hls.ts:321
+(anonymous) @ base-stream-controller.ts:853
+(anonymous) @ base-stream-controller.ts:799
+Promise.catch
+(anonymous) @ base-stream-controller.ts:799
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+(anonymous) @ stream-controller.ts:161
+(anonymous) @ hls.ts:434
+(anonymous) @ hls.ts:433
+(anonymous) @ (index):59
+setTimeout
+(anonymous) @ (index):59
+(anonymous) @ index.js:203
+(anonymous) @ hls.ts:310
+(anonymous) @ hls.ts:321
+(anonymous) @ base-stream-controller.ts:853
+(anonymous) @ base-stream-controller.ts:799
+Promise.catch
+(anonymous) @ base-stream-controller.ts:799
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setTimeout
+(anonymous) @ task-loop.ts:119
+(anonymous) @ base-stream-controller.ts:1585
+(anonymous) @ stream-controller.ts:900
+(anonymous) @ index.js:203
+(anonymous) @ hls.ts:310
+(anonymous) @ hls.ts:321
+(anonymous) @ base-stream-controller.ts:853
+(anonymous) @ base-stream-controller.ts:799
+Promise.catch
+(anonymous) @ base-stream-controller.ts:799
+(anonymous) @ base-stream-controller.ts:370
+(anonymous) @ base-stream-controller.ts:346
+(anonymous) @ stream-controller.ts:380
+(anonymous) @ stream-controller.ts:356
+(anonymous) @ stream-controller.ts:211
+(anonymous) @ task-loop.ts:106
+setInterval
+(anonymous) @ task-loop.ts:68
+(anonymous) @ stream-controller.ts:127
+(anonymous) @ hls.ts:434
+(anonymous) @ hls.ts:433
+(anonymous) @ (index):59
