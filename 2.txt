@@ -4,6 +4,20 @@ set -euo pipefail
 # 1) Stop the previous Remote Browser server and its Dev Tunnel.
 pkill -f '[n]ode server.js' 2>/dev/null || true
 pkill -f '[d]evtunnel host -p 8079' 2>/dev/null || true
+
+# Stop only the Chrome process that uses this project's profile.
+CHROME_PROFILE="$HOME/rb-profile"
+pkill -f "[c]hrome.*--user-data-dir=${CHROME_PROFILE}" 2>/dev/null || true
+sleep 3
+
+# Do not remove Chrome locks while a matching Chrome process is still alive.
+if pgrep -f "[c]hrome.*--user-data-dir=${CHROME_PROFILE}" >/dev/null 2>&1; then
+  echo "ERROR: Chrome is still using ${CHROME_PROFILE}; refusing to remove its lock files."
+  exit 1
+fi
+
+# Clear stale singleton locks left behind by an interrupted Codespace shutdown.
+rm -f "${CHROME_PROFILE}/SingletonLock" "${CHROME_PROFILE}/SingletonSocket" "${CHROME_PROFILE}/SingletonCookie"
 sleep 2
 
 # 2) Clear this terminal display.
