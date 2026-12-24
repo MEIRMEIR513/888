@@ -1,52 +1,17 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# שידור חי עם FFmpeg: העתקת קובצי ה-MP4 מ-/workspaces/S אל ~/Videos,
-# הפעלת remote-live ופרסום שלו ל-Dev Tunnel כמו בענף http-devtunnel.
-# להריץ בטרמינל של אותו GitHub Codespace.
+# נגן וידאו ל-Azure Cloud Shell: התקנה בלי sudo והפעלה בפקודה אחת.
+# להריץ בטרמינל של Azure Cloud Shell (Bash).
 #
-# שים לב: לצורך בדיקה בלבד האימות בטוקן כבוי כרגע בתוך install-http.sh
-# עצמו. כל מי שיש לו את כתובת הטאנל יכול לצפות בשידור.
+# אחרי ההרצה: Web Preview (האייקון למעלה) -> Configure -> פורט 8099
+# -> Open and browse. הסרטים נלקחים מ-~/Videos ומ-~/clouddrive/Videos.
 
-# 1) העתקת הסרטונים לתיקייה שממנה remote-live משדר
-mkdir -p "$HOME/Videos"
-cp -v /workspaces/S/*.mp4 "$HOME/Videos/" 2>/dev/null || echo "No MP4 files in /workspaces/S (test pattern will be broadcast)"
-ls -lh "$HOME/Videos"
-
-# 2) FFmpeg נדרש לשידור החי
-if ! command -v ffmpeg >/dev/null 2>&1; then
-  sudo apt-get update
-  sudo apt-get install -y ffmpeg
-fi
-ffmpeg -version | head -1
-
-# 3) הורדה או עדכון של ריפו remote-live
-WORKDIR="/workspaces/remote-live"
-if [ -d "$WORKDIR/.git" ]; then
-  cd "$WORKDIR"
-  REMOTE="$(git remote get-url origin)"
-  case "$REMOTE" in
-    https://github.com/MEIRMEIR513/remote-live|https://github.com/MEIRMEIR513/remote-live.git|git@github.com:MEIRMEIR513/remote-live.git)
-      ;;
-    *)
-      echo "ERROR: $WORKDIR is a different Git repository ($REMOTE). Stopping."
-      exit 1
-      ;;
-  esac
-  git pull --ff-only origin main
+cd "$HOME"
+if [ -d "$HOME/cloudshell-video/.git" ]; then
+  git -C "$HOME/cloudshell-video" pull --ff-only origin main
 else
-  git clone https://github.com/MEIRMEIR513/remote-live.git "$WORKDIR"
-  cd "$WORKDIR"
+  git clone https://github.com/MEIRMEIR513/cloudshell-video.git "$HOME/cloudshell-video"
 fi
 
-# 4) עצירת שרת וטאנל קודמים של remote-live על פורט 8090, אם רצים
-pkill -f '[d]evtunnel host -p 8090' 2>/dev/null || true
-fuser -k 8090/tcp 2>/dev/null || true
-sleep 1
-
-# 5) הפעלת השידור החי ופרסום ל-Dev Tunnel.
-#    הטאנל ידפיס כתובת ציבורית: https://....devtunnels.ms
-#    פתח אותה בדפדפן כמו שהיא, בלי טוקן (בדיקה בלבד).
-#    FFmpeg מנגן בשרת בזמן אמת; הדפדפן מצטרף לנקודה החיה בשידור.
-echo "Starting remote-live broadcast and publishing port 8090 via Dev Tunnel..."
-VIDEO_DIR="$HOME/Videos" PORT=8090 bash install-http.sh
+bash "$HOME/cloudshell-video/restart.sh"
