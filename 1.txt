@@ -1,3 +1,18 @@
-8099/:1 Uncaught (in promise) SyntaxError: Unexpected token '<', "<feed xmln"... is not valid JSON
-VM27:1 Uncaught (in promise) SyntaxError: Unexpected token '<', "<feed xmln"... is not valid JSON
-עדיין אין כותב שאין זה קונסולת הדפדפן
+מיר: 🇮🇱🇮🇱🇮🇱 [7700742449076948225].mp4 (hevc/aac) → 🇮🇱🇮🇱🇮🇱 [7700742449076948225].converted.mp4
+   ✔ הומר תוך 29 שניות → 🇮🇱🇮🇱🇮🇱 [7700742449076948225].converted.mp4
+🔄 ממיר: Outer.Banks.S01E06.1080p.WEBRip.x265-KONTRAST.MP4 (hevc/aac) → Outer.Banks.S01E06.1080p.WEBRip.x265-KONTRAST.converted.mp4
+   ⏳ 0%^C
+^C
+   ❌ ההמרה נכשלה (ffmpeg יצא עם קוד 255):
+      [libx264 @ 0x189c20c0] kb/s:440.54
+      [aac @ 0x18a61700] Qavg: 490.852
+      Exiting normally, received signal 2.
+
+📊 סיכום:
+   ✔ נתמכים (דולגו): 0
+   🔄 הומרו: 1
+   ⏭️  דולגו כי כבר קיים קובץ מומר: 0
+   ⏭️  דולגו כי הם עצמם קבצים מומרים: 0
+   ❌ נכשלו: 1
+wrytzmh [ ~/cloudshell-video ]$ 
+wrytzmh [ ~/cloudshell-video ]$ 
