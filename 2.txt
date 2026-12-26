@@ -1,7 +1,13 @@
 #!/usr/bin/env bash
 set -euo pipefail
-# עדכון והפעלת הנגן. להריץ ב-Azure Cloud Shell.
-# אחרי ההרצה: Web Preview פורט 8099, רענון Ctrl+F5.
-# בדוק את שורת "תמיכת הדפדפן הזה" ולחץ "נגן ישיר (HEVC)" ליד הפרק.
-git -C "$HOME/cloudshell-video" pull --ff-only
-bash "$HOME/cloudshell-video/restart.sh"
+# עדכון remote-browser ענף HTTP (עם כפתורי העתקה) והפעלה.
+# להריץ במקום שבו רץ השרת (Codespace / Cloud Shell).
+if [ -d "$HOME/remote-browser/.git" ]; then
+  git -C "$HOME/remote-browser" fetch origin http-devtunnel
+  git -C "$HOME/remote-browser" checkout http-devtunnel
+  git -C "$HOME/remote-browser" pull --ff-only
+else
+  git clone --branch http-devtunnel https://github.com/MEIRMEIR513/remote-browser.git "$HOME/remote-browser"
+fi
+cd "$HOME/remote-browser"
+bash install-http.sh
