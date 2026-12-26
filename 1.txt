@@ -1,1 +1,1 @@
-כנס אל https://ivr.pitronai.com/ אני אבצע את הכניסה
+https://ivr.pitronai.com/api/auth/email/verify?token=e5e6640eca616d7eae4d7416d2ecce1a003c8c596c838b6c137c09275433024c
